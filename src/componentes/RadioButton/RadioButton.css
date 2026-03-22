@@ -1,0 +1,10 @@
+.RadioButton {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.RadioButton label {
+  display: contents;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
